@@ -6,7 +6,7 @@ const projects = {
 const galleries = {
   remo:[['remo-home.jpg','首頁'],['remo-car.jpg','車籍資料卡'],['remo-charts.jpg','業績總覽']],
   fans:[['myfans-home.jpg','首頁（內容已遮蔽）'],['myfans-sales.jpg','帳務中心（資料已遮蔽）']],
-  ott:[['elta-home.jpg','首頁'],['elta-sports.jpg','運動']
+  ott:[['elta-home.jpg','首頁'],['elta-sports.jpg','運動'],['elta-mobile.jpg','手機版']
   ]
 };
 const dialog = document.querySelector('#project-dialog');
@@ -38,20 +38,8 @@ document.querySelectorAll('[data-project]').forEach(button => button.addEventLis
     figure.append(img,label);
     return figure;
   }));
-  let video = document.querySelector('#tour-video');
-  if (!video) {
-    video = document.createElement('video');
-    video.id = 'tour-video';
-    video.controls = true;
-    video.preload = 'none';
-    video.playsInline = true;
-    gallery.after(video);
-  }
-  const names = {remo:'remo',fans:'myfans',ott:'elta'};
-  video.src = 'assets/' + names[button.dataset.project] + '-tour.mp4';
-  video.setAttribute('aria-label','已遮蔽畫面導覽影片');
   dialog.showModal();
 }));
 document.querySelector('.close').addEventListener('click', () => dialog.close());
-dialog.addEventListener('close', () => { document.querySelector('#tour-video')?.pause(); lastTrigger?.focus(); });
+dialog.addEventListener('close', () => lastTrigger?.focus());
 dialog.addEventListener('click', event => {if(event.target === dialog) dialog.close();});

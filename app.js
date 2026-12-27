@@ -1,7 +1,7 @@
 const projects = {
-  remo: {title:'Remo 車行管理系統', description:'2023 年起參與汽機車行營運管理系統，從前端建置逐步延伸至後端與長期維運。', list:['從零建置前端並參與兩次改版','開發 API、改善效能與維護資料庫','協助審查報表自動化及 OWASP 資安檢測'], url:'https://remo.tw/'},
+  remo: {title:'Remo 車行管理系統', description:'2023 年起參與汽機車行營運管理系統，從前端建置逐步延伸至後端與長期維運。', list:['從零建置前端並參與兩次改版','開發 API、改善效能與維護資料庫','協助審查報表自動化及 OWASP 資安檢測']},
   fans: {title:'MyFans 亞洲美粉', description:'接手內容訂閱平台主站及管理後台，配合營運需求持續更新功能。', list:['維護前端介面與後端 API','升級影音發布功能','建置與維護公司及創作人帳務系統']},
-  ott: {title:'愛爾達 OTT', description:'2016 年參與體育線上串流網站前端開發。', list:['建置全站頁面與響應式版面','與設計及影音播放、直播服務後端工程師協作'], url:'https://eltaott.tv/'}
+  ott: {title:'愛爾達 OTT', description:'2016 年參與體育線上串流網站前端開發。', list:['建置全站頁面與響應式版面','與設計及影音播放、直播服務後端工程師協作']}
 };
 const dialog = document.querySelector('#project-dialog');
 let lastTrigger;
